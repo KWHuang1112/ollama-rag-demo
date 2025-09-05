@@ -1,0 +1,9 @@
+langchain
+faiss-cpu
+sentence-transformers
+gradio
+ollama
+PyMuPDF
+python-docx
+unstructured
+pypdf
